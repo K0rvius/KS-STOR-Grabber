@@ -5,9 +5,9 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=ducktail
-Group=ducktail
-ExecStart=/usr/bin/python3 /home/ducktail/ovh-orderer/ovh_orderer.py --live
+User=yourusername
+Group=yourusergroup
+ExecStart=/usr/bin/python3 /whereveryoustoredthescript
 Restart=on-failure
 RestartSec=10
 
