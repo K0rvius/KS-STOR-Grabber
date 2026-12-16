@@ -1,0 +1,15 @@
+[Unit]
+Description=OVH KS-STOR auto-orderer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ducktail
+Group=ducktail
+ExecStart=/usr/bin/python3 /home/ducktail/ovh-orderer/ovh_orderer.py --live
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

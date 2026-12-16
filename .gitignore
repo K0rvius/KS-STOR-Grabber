@@ -1,0 +1,9 @@
+# Never commit credentials or runtime state
+config.json
+state.json
+state.json.bak*
+LIVE
+STOP
+logs/
+*.log
+__pycache__/
