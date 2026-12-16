@@ -1,5 +1,7 @@
 # OVH KS-STOR Auto-Orderer
 
+**Note: This is vibe coded, plsnobully**
+
 A small, single-file Python script that watches OVHcloud Eco for a restock of
 one specific server configuration and orders it the moment it appears —
 faster than a human refreshing the page. Restocks of popular Eco plans often
