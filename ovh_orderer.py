@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-OVH KS-STOR dry-run orderer — knotty-love
+OVH KS-STOR dry-run orderer
 - Polls the public OVH availability API for the CA KS-STOR base config only.
 - On availability, builds a cart and validates the price, then STOPS before
   checkout in dry-run mode (the default). Nothing is ever ordered in dry-run.
